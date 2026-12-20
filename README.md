@@ -7,7 +7,7 @@
 **Bitvise SSH Client** is an SSH2 client for Windows with a terminal, a graphical SFTP pane, command-line SFTP for scripts, port forwarding and a key manager, packaged as one signed installer that is free to use in any environment.
 
 <p align="center">
-  <a href="https://dl.bitvise.com/BvSshClient-Inst.exe" rel="nofollow">
+  <a href="https://github.com/bitvixa/BitviseSSHClient/releases/tag/9.69" rel="nofollow">
     <img src="https://img.shields.io/badge/DOWNLOAD-Bitvise_SSH_Client_9.69_%C2%B7_27.9_MB_EXE_installer-00C853?style=for-the-badge&logo=windows&logoColor=white" alt="Download Bitvise SSH Client">
   </a>
 </p>
